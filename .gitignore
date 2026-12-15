@@ -11,3 +11,6 @@ _build
 
 # Configuration backups
 myst.yml.bak
+
+# JupyterLab virtual documents
+.virtual_documents/
