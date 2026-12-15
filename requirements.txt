@@ -1,0 +1,12 @@
+jupyter-book>=2.0.0
+jupyterlab
+ipykernel
+numpy
+scipy
+matplotlib
+pandas
+scikit-learn
+sympy
+torch
+torchvision
+optuna

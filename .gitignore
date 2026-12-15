@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+_build/
+.env
+*.pyc
+
+# MyST build outputs
+_build
+
+# Configuration backups
+myst.yml.bak

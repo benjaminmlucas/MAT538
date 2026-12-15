@@ -1,0 +1,106 @@
+version: 1
+
+project:
+  title: "MAT538: Mathematical Foundations of Deep Learning"
+
+  description: >
+    A graduate mathematics course exploring the mathematical
+    foundations of deep learning through theory, derivation,
+    implementation, and experimentation.
+
+  authors:
+    - name: Benjamin Lucas
+      affiliation: Northern Arizona University
+
+  keywords:
+    - Mathematics
+    - Deep Learning
+    - Neural Networks
+    - Optimization
+    - Machine Learning
+
+  toc:
+    - file: index.ipynb
+
+    # Part I
+    - file: 01_mathematical_foundations/index.ipynb
+      children:
+        - file: 01_mathematical_foundations/01_linear_regression.ipynb
+        - file: 01_mathematical_foundations/02_gradient_descent.ipynb
+        - file: 01_mathematical_foundations/03_logistic_regression.ipynb
+        - file: 01_mathematical_foundations/04_computational_graphs.ipynb
+
+    # Part II
+    - file: 02_deep_neural_networks/index.ipynb
+      children:
+        - file: 02_deep_neural_networks/05_neural_networks.ipynb
+        - file: 02_deep_neural_networks/06_forward_propagation.ipynb
+        - file: 02_deep_neural_networks/07_loss_functions.ipynb
+        - file: 02_deep_neural_networks/08_backpropagation.ipynb
+        - file: 02_deep_neural_networks/09_training.ipynb
+
+    # Part III
+    - file: 03_optimization/index.ipynb
+      children:
+        - file: 03_optimization/10_optimization_geometry.ipynb
+        - file: 03_optimization/11_adaptive_optimization.ipynb
+        - file: 03_optimization/12_stability_generalization.ipynb
+        - file: 03_optimization/13_hyperparameters.ipynb
+
+    # Part IV
+    - file: 04_convolutional_networks/index.ipynb
+      children:
+        - file: 04_convolutional_networks/14_convolution.ipynb
+        - file: 04_convolutional_networks/15_convolutional_layers.ipynb
+        - file: 04_convolutional_networks/16_cnn_backpropagation.ipynb
+        - file: 04_convolutional_networks/17_cnn_architectures.ipynb
+
+    # Part V
+    - file: 05_recurrent_networks/index.ipynb
+      children:
+        - file: 05_recurrent_networks/18_recurrent_networks.ipynb
+        - file: 05_recurrent_networks/19_backpropagation_through_time.ipynb
+        - file: 05_recurrent_networks/20_lstm.ipynb
+
+    # Part VI
+    - file: 06_transformers/index.ipynb
+      children:
+        - file: 06_transformers/21_attention.ipynb
+        - file: 06_transformers/22_multihead_attention.ipynb
+        - file: 06_transformers/23_transformer_architecture.ipynb
+        - file: 06_transformers/24_learning_with_transformers.ipynb
+
+    # Part VII: Mathematical Extensions
+    - file: 07_mathematical_extensions/index.ipynb
+      children:
+        - file: 07_mathematical_extensions/A_gradient_descent_convergence.ipynb
+        - file: 07_mathematical_extensions/B_logistic_regression_convexity.ipynb
+        - file: 07_mathematical_extensions/C_universal_approximation.ipynb
+        - file: 07_mathematical_extensions/D_automatic_differentiation.ipynb
+        - file: 07_mathematical_extensions/E_sgd_convergence.ipynb
+        - file: 07_mathematical_extensions/F_generalization_theory.ipynb
+        - file: 07_mathematical_extensions/G_convolution_equivariance.ipynb
+        - file: 07_mathematical_extensions/H_recurrent_dynamical_systems.ipynb
+        - file: 07_mathematical_extensions/I_attention_equivariance.ipynb
+
+    # Mathematical and Computational Reference
+    - file: appendices/index.ipynb
+      children:
+        - file: appendices/mathematical_notation.ipynb
+        - file: appendices/linear_algebra.ipynb
+        - file: appendices/matrix_calculus.ipynb
+        - file: appendices/probability.ipynb
+        - file: appendices/numerical_stability.ipynb
+        - file: appendices/numpy_reference.ipynb
+        - file: appendices/pytorch_reference.ipynb
+        - file: appendices/environment_setup.ipynb
+
+    # Final Project
+    - file: project/index.ipynb
+      children:
+        - file: project/guidelines.ipynb
+        - file: project/suggested_topics.ipynb
+
+site:
+  template: book-theme
+  title: "MAT538 — Mathematical Foundations of Deep Learning"
