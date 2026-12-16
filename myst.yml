@@ -22,6 +22,12 @@ project:
   toc:
     - file: index.ipynb
 
+    # Getting Started
+    - title: Getting Started
+      children:
+        - file: 00_getting_started/01_using_textbook.ipynb
+        - file: 00_getting_started/02_python_environment.ipynb
+        - file: 00_getting_started/03_python_refresher.ipynb
     # Part I
     - file: 01_mathematical_foundations/index.ipynb
       children:
